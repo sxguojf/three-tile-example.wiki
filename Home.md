@@ -1,8 +1,12 @@
 Welcome to the three-tile-example wiki!
 
-three-tile 最小化应用示例：
+# three-tile 最小化应用示例：
 
-`
+不用web服务器，保存为html后，用浏览器打开即可运行
+
+操作：鼠标左键平移；右键旋转；滚轮缩放
+
+```html
 <!DOCTYPE html>
 <html lang="zh-cn">
 	<head>
@@ -97,4 +101,9 @@ three-tile 最小化应用示例：
 	</body>
 </html>
 
-`
+```
+
+![image](https://github.com/sxguojf/three-tile-example/assets/67039275/0e4d79ad-fef2-4aef-b497-2513b5fe617c)
+
+![image](https://github.com/sxguojf/three-tile-example/assets/67039275/d4ab9b1c-676c-4f5e-a9a0-b7132093360c)
+
