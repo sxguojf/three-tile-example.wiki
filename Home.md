@@ -52,7 +52,7 @@ Welcome to the three-tile-example wiki!
 
 			// MapBoxToken 请更换为你自己申请的key
 			const MAPBOXKEY =
-				"pk.eyJ1Ijoic2hhbmUwMjIwNzIiLCJhIjoiY2p5amF6YnFiMDB0YjNkcGU1ZWxoMWl0NiJ9.TsmgK5-HJKWOE-DscbNbTA";
+				"pk.eyJ1Ijoic3ZjLW9rdGEtbWFwYm94LXN0YWZmLWFjY2VzcyIsImEiOiJjbG5sMnBoMm0xeWZzMmtyaWl0b2wyN2FuIn0.-zx1KP3Oy-7YzWcvhbv22Q";
 
 			// mapbox影像数据源
 			const mapBoxImgSource = new tt.plugin.MapBoxSource({
